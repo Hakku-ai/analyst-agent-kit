@@ -1,0 +1,19 @@
+{
+  "name": "analyst-skills",
+  "version": "1.0.0",
+  "description": "Скиллы аналитика: план исследования, вики по источникам, проверка чисел, HTML-презентация, правка текста, критический разбор.",
+  "author": {
+    "name": "Hakku",
+    "url": "https://hakku.ai"
+  },
+  "repository": "https://github.com/Hakku-ai/analyst-agent-kit",
+  "license": "MIT",
+  "keywords": ["analytics", "research", "skills"],
+  "skills": "./.agents/skills/",
+  "interface": {
+    "displayName": "Analyst skills",
+    "shortDescription": "Скиллы аналитика для исследований и презентаций",
+    "developerName": "Hakku",
+    "category": "Productivity"
+  }
+}

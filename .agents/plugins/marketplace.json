@@ -1,0 +1,20 @@
+{
+  "name": "analyst-agent-kit",
+  "interface": {
+    "displayName": "Analyst agent kit"
+  },
+  "plugins": [
+    {
+      "name": "analyst-skills",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
